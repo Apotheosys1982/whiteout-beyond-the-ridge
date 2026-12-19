@@ -1,9 +1,9 @@
 <p align="center"><sub>BARROS SPATIAL &nbsp; / &nbsp; FIRST-PERSON CAMPAIGN</sub></p>
 <h1 align="center">WHITEOUT — Beyond the Ridge</h1>
 <p align="center"><strong>The station is only the beginning.</strong></p>
-<p align="center"><a href="https://apotheosys1982.github.io/whiteout-beyond-the-ridge/"><img src="docs/badges/launch.svg" alt="Play in browser"></a> &nbsp; <a href="https://apotheosys1982.github.io/whiteout-beyond-the-ridge/watch.html"><img src="docs/badges/watch.svg" alt="Watch 51 seconds"></a> &nbsp; <a href="https://github.com/Apotheosys1982/whiteout-beyond-the-ridge/raw/refs/heads/main/docs/index.html"><img src="docs/badges/download.svg" alt="Download 7.65 MB"></a></p>
+<p align="center"><a href="https://barros-whiteout.netlify.app/"><img src="docs/badges/launch.svg" alt="Play in browser"></a> &nbsp; <a href="https://apotheosys1982.github.io/whiteout-beyond-the-ridge/watch.html"><img src="docs/badges/watch.svg" alt="Watch 51 seconds"></a> &nbsp; <a href="https://github.com/Apotheosys1982/whiteout-beyond-the-ridge/raw/refs/heads/main/docs/index.html"><img src="docs/badges/download.svg" alt="Download 7.65 MB"></a></p>
 
-[![Kestrel Station in the snow](docs/cover.jpg)](https://apotheosys1982.github.io/whiteout-beyond-the-ridge/)
+[![Kestrel Station in the snow](docs/cover.jpg)](https://barros-whiteout.netlify.app/)
 
 Restore power in the research wing and find the hidden route through Kestrel Station. Beyond the storm shutters, a frozen valley separates you from the glacial reactor. Three optional field logs are tucked along the route.
 
