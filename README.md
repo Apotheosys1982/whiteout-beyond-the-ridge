@@ -9,6 +9,8 @@ Restore power in the research wing and find the hidden route through Kestrel Sta
 
 <table><tr><td width="33%"><img src="docs/one.jpg" alt="Research wing"><br><sub>Research wing</sub></td><td width="33%"><img src="docs/two.jpg" alt="Alpine crossing"><br><sub>Alpine crossing</sub></td><td width="33%"><img src="docs/three.jpg" alt="Glacial reactor"><br><sub>Glacial reactor</sub></td></tr></table>
 
+**Website update** · Share the live link for a scene preview or use Add to Home Screen to save its icon. To rebuild the Netlify edition, run `python3 build-site.py` with Python 3.10 or newer in a fresh checkout. Publish only `site-dist/`. The downloadable edition in `docs/` is unchanged.
+
 ## First steps
 
 | | Controls |
